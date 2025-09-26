@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "Remote Search Scraper Demo",
+  "version": "1.2.0",
+  "description": "Nhận lệnh từ server, xin phép user, mở Google, cào dữ liệu và trả về server.",
+  "permissions": [
+    "tabs",
+    "scripting",
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://*.google.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Remote Search Scraper",
+    "default_popup": "popup.html"
+  },
+  "icons": {
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "confirm.html",
+        "confirm.js"
+      ],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
